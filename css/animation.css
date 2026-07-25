@@ -1,0 +1,338 @@
+/*====================================================
+        PORTFOLIO WEBSITE ANIMATION CSS
+=====================================================*/
+
+/* ================= HERO CONTENT ================= */
+
+.hero-left{
+    animation:fadeLeft 1.2s ease;
+}
+
+.hero-right{
+    animation:fadeRight 1.2s ease;
+}
+
+/* ================= PROFILE IMAGE ================= */
+
+.profile-card{
+    animation:floatImage 4s ease-in-out infinite;
+}
+
+/* ================= BUTTON ================= */
+
+.btn{
+    animation:buttonGlow 3s infinite;
+}
+
+/* ================= LOGO ================= */
+
+.logo{
+    animation:logoGlow 3s infinite;
+}
+
+/* ================= SECTION TITLE ================= */
+
+.section-title{
+    animation:fadeUp 1.2s ease;
+}
+
+/* ================= SKILL CARD ================= */
+
+.skill-card{
+    animation:fadeUp 1s ease;
+}
+
+/* ================= PROJECT CARD ================= */
+
+.project-card{
+    animation:fadeUp 1.2s ease;
+}
+
+/* ================= ABOUT IMAGE ================= */
+
+.about-image img{
+    animation:zoomIn 1.5s ease;
+}
+
+/* ================= CONTACT FORM ================= */
+
+.contact form{
+    animation:fadeUp 1.2s ease;
+}
+
+/*====================================================
+                KEYFRAMES
+=====================================================*/
+
+/* Floating Image */
+
+@keyframes floatImage{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-20px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+/* Fade Left */
+
+@keyframes fadeLeft{
+
+0%{
+
+opacity:0;
+
+transform:translateX(-80px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+/* Fade Right */
+
+@keyframes fadeRight{
+
+0%{
+
+opacity:0;
+
+transform:translateX(80px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+/* Fade Up */
+
+@keyframes fadeUp{
+
+0%{
+
+opacity:0;
+
+transform:translateY(60px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* Zoom */
+
+@keyframes zoomIn{
+
+0%{
+
+opacity:0;
+
+transform:scale(.8);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+
+/* Logo Glow */
+
+@keyframes logoGlow{
+
+0%{
+
+filter:drop-shadow(0 0 5px #00d4ff);
+
+}
+
+50%{
+
+filter:drop-shadow(0 0 20px #8b5cf6);
+
+}
+
+100%{
+
+filter:drop-shadow(0 0 5px #00d4ff);
+
+}
+
+}
+
+/* Button Glow */
+
+@keyframes buttonGlow{
+
+0%{
+
+box-shadow:0 0 15px rgba(0,212,255,.35);
+
+}
+
+50%{
+
+box-shadow:0 0 30px rgba(139,92,246,.55);
+
+}
+
+100%{
+
+box-shadow:0 0 15px rgba(0,212,255,.35);
+
+}
+
+}
+
+/* Background Animation */
+
+@keyframes moveOne{
+
+0%{
+
+transform:translate(0,0);
+
+}
+
+50%{
+
+transform:translate(120px,80px);
+
+}
+
+100%{
+
+transform:translate(0,0);
+
+}
+
+}
+
+@keyframes moveTwo{
+
+0%{
+
+transform:translate(0,0);
+
+}
+
+50%{
+
+transform:translate(-120px,-80px);
+
+}
+
+100%{
+
+transform:translate(0,0);
+
+}
+
+}
+
+/* Card Hover Animation */
+
+.skill-card:hover,
+.project-card:hover,
+.about-info div:hover{
+
+animation:cardHover .5s forwards;
+
+}
+
+@keyframes cardHover{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+100%{
+
+transform:translateY(-12px);
+
+}
+
+}
+
+/* Smooth Image Zoom */
+
+.project-card img:hover,
+.about-image img:hover{
+
+transform:scale(1.08);
+
+transition:.5s;
+
+}
+
+/* Contact Inputs */
+
+.contact input:focus,
+.contact textarea:focus{
+
+transition:.4s;
+
+transform:scale(1.02);
+
+}
+
+/* Footer */
+
+footer{
+
+animation:fadeUp 1.5s ease;
+
+}
+/*======================
+   Progress Animation
+=======================*/
+
+@keyframes progressAnimation{
+
+0%{
+
+width:0;
+
+}
+
+}
+
+/*====================================================
+                    END
+=====================================================*/
